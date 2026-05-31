@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | QR code component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+    .container {
+      display: grid;
+      justify-items: flex;
+      align-items: center;
+      gap: 20px;
+      max-width: 400px;
+      margin: 50px auto;
+      padding: 20px;
+      background-color: hsl(0, 0%, 100%);
+      border-radius: 10px;
+      border: 1px solid hsl(0, 0%, 7%);
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      width: fit-content;
+    }
+    .background-photo img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+    .description-tag {
+      text-align: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: hsl(220, 15%, 55%);
+      font-size: 20px;
+      
+    }
+    .heading-tag h2 {
+      color: hsl(218, 44%, 22%);
+      font-size: 35px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+<div id="main-content" class="container">
+  <div id="backgroundPhoto" class="background-photo">
+    <img src="./images/image-qr-code.png" alt="QR Code">
+  </div>
+  <div id="heading" class="heading-tag">
+    <h2>Improve your front-end skills by building projects</h2>
+  </div>
+  <div id="description" class="description-tag">
+    <p>Scan the QR code to visit Frontend Mentor and take your coding skills to the next level</p>
+  </div>
+</div>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Dinusha Dilshani</a>.
+  </footer>
+</body>
+</html>
